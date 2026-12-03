@@ -14,6 +14,12 @@ The institutional website is a lightweight static site built with HTML, CSS, and
 - Styles: `styles.css`
 - Interactions: `script.js`
 - Brand mark: `assets/snowflake.svg`
+- Primary logo lockup: `assets/logo-lockup.svg`
+- Monochrome mark: `assets/snowflake-mono.svg`
+- Favicon: `assets/favicon.svg`
+- Mascot artwork: `assets/snow-mascot.svg`
+
+See [`BRAND_ASSETS.md`](BRAND_ASSETS.md) for usage guidance.
 
 To preview locally, open `index.html` in a browser or run a local static server from the repository root:
 
