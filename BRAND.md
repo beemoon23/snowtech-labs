@@ -1,6 +1,6 @@
-# Brand Guidelines — Initial Draft
+# Brand Guidelines — Working Direction
 
-This document records the first working direction for SnowTech Labs. It is a practical starting point, not a final registered brand specification.
+This document records the current working identity. The system should feel designed by a thoughtful technology studio—not like a generic AI startup.
 
 ## Brand
 
@@ -9,7 +9,7 @@ This document records the first working direction for SnowTech Labs. It is a pra
 
 ## Brand idea
 
-A technology lab combining curiosity, engineering discipline, and a willingness to explore. The snow theme represents clarity, adaptability, precision, and a recognizable visual identity—not a limitation to winter imagery.
+An independent technology lab combining curiosity, engineering discipline, and a willingness to explore. The snow theme represents clarity, adaptability, precision, and a recognizable identity—not a limitation to winter imagery.
 
 ## Personality
 
@@ -17,31 +17,51 @@ A technology lab combining curiosity, engineering discipline, and a willingness 
 - Technical, but approachable.
 - Ambitious, but honest.
 - Curious, inclusive, and responsible.
+- Human in tone; precise in execution.
 
-## Visual direction
+## Visual principles
 
-- **Base:** deep navy / near-black.
-- **Primary accents:** icy blue and cyan.
-- **Secondary accent:** violet.
-- **Neutral:** white and cool gray.
-- **Symbol direction:** geometric snowflake or crystalline mark combined with subtle technology/network cues.
-- **Typography direction:** modern, highly legible sans-serif fonts.
+1. **Restraint over spectacle.** Avoid excessive glow, gradients, generic circuit patterns, robot imagery, and decorative effects.
+2. **Clarity over decoration.** Strong typography, useful hierarchy, generous spacing, and accessible contrast.
+3. **A distinct mark.** Use the geometric snow crystal as a compact, recognizable brand asset.
+4. **Real personality.** Snow is the official mascot, inspired by the real Golden Retriever. Keep his warm, friendly character; avoid turning him into a robotic cliché.
+5. **Products first.** Technology should be evident in the quality of what we build, not only in visual effects.
 
-Suggested starting palette (subject to visual accessibility review):
+## Color palette
 
 | Role | Color | Hex |
 | --- | --- | --- |
-| Deep background | Midnight navy | `#081321` |
-| Primary blue | Electric blue | `#3478F6` |
-| Cyan | Ice cyan | `#00D5F2` |
-| Violet | Aurora violet | `#875CF6` |
-| Light | Frost white | `#F2F7FC` |
-| Muted text | Cool gray | `#A9B8CA` |
+| Primary background | Midnight navy | `#0B1420` |
+| Secondary background | Deep slate | `#101D2B` |
+| Primary text | Frost white | `#F1F5F8` |
+| Secondary text | Cool gray | `#A7B5C3` |
+| Accent | Ice cyan | `#83D7E6` |
+| Secondary accent | Glacier blue | `#65A9E8` |
+| Mascot accent | Warm gold | `#D9A66A` |
+
+Gold is reserved primarily for Snow-related details. Cyan and blue are used sparingly for interface and brand accents. Violet may be introduced for specific product identities, not as a default decoration.
+
+## Typography
+
+- **Manrope:** headings and brand display.
+- **DM Sans:** body copy and interface text.
+
+Use accessible sizes and comfortable line lengths. Avoid all-caps for long copy.
+
+## Logo
+
+The primary mark is a geometric snow crystal built from a simple, balanced line structure. It must remain legible in monochrome and at small sizes. Do not add shadows or gradients to the master vector artwork.
+
+## Mascot: Snow
+
+Snow is the official mascot of SnowTech Labs. The initial web illustration is a placeholder representation while the final character artwork is developed from approved reference photos. Preserve the real dog's recognizable golden coat, face, expression, and friendly personality in future artwork.
+
+Use the mascot as a supporting brand character—not as a replacement for the corporate logo.
 
 ## Writing style
 
-Use clear, direct language. Explain technical concepts without unnecessary jargon. Avoid exaggerated claims such as “revolutionary,” “unbreakable,” or “the best” unless independently substantiated.
+Use clear, direct language. Explain technical concepts without unnecessary jargon. Avoid exaggerated claims unless independently substantiated.
 
 ## Product naming
 
-SnowTech Labs is the umbrella brand. Domain names such as SnowAI and SnowApps are working names and should be checked for availability, conflicts, and suitability before commercial use.
+SnowTech Labs is the umbrella brand. SnowAI, SnowApps, SnowGames, SnowSystems, SnowCloud, SnowSecurity, and SnowResearch are working names for areas of exploration, not claims that separate products already exist.
