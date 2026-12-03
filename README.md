@@ -6,6 +6,25 @@ SnowTech Labs is an independent technology lab focused on researching, designing
 
 We explore software engineering, artificial intelligence, applications, games, cloud infrastructure, security, and emerging technologies. We choose tools based on the problem—not the other way around.
 
+## Website
+
+The institutional website is a lightweight static site built with HTML, CSS, and vanilla JavaScript.
+
+- Entry point: `index.html`
+- Styles: `styles.css`
+- Interactions: `script.js`
+- Brand mark: `assets/snowflake.svg`
+
+To preview locally, open `index.html` in a browser or run a local static server from the repository root:
+
+```bash
+python -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+The GitHub Pages workflow is prepared in `.github/workflows/pages.yml`. To publish, enable GitHub Pages in repository settings and select **GitHub Actions** as the build and deployment source. The repository is currently private; public access and plan eligibility should be checked before enabling publication.
+
 ## What we do
 
 | Domain | Focus |
@@ -37,11 +56,11 @@ There is no single required programming language. Depending on the project, the 
 
 ## Repository purpose
 
-This repository is the governance and documentation foundation of SnowTech Labs. Product source code should live in dedicated repositories with their own requirements, architecture, lifecycle, and release process.
+This repository is the governance, brand, and website foundation of SnowTech Labs. Product source code should live in dedicated repositories with their own requirements, architecture, lifecycle, and release process.
 
 ## Current status
 
-SnowTech Labs is in its foundation phase. No public product release is announced yet.
+SnowTech Labs is in its foundation phase. The first institutional website and working visual identity are now in the repository. No public product release is announced yet.
 
 ## Contact and contribution
 
