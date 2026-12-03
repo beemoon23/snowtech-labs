@@ -32,6 +32,11 @@ jobs:
           test -s styles.css
           test -s script.js
           test -s assets/snowflake.svg
+          test -s assets/snow-mascot.svg
+          test -s assets/logo-lockup.svg
+          test -s assets/snowflake-mono.svg
+          test -s assets/favicon.svg
+          python3 scripts/check_site.py
           mkdir -p _site/assets
           cp index.html styles.css script.js _site/
           cp -R assets/. _site/assets/
