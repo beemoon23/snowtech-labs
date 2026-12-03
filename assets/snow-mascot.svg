@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+<title id="title">Snow, mascote da SnowTech Labs</title>
+<desc id="desc">Retrato vetorial acolhedor de um Golden Retriever dourado, com expressão amigável e lenço azul-marinho.</desc>
+<defs>
+ <linearGradient id="fur" x1="160" y1="80" x2="470" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#F7D69C"/><stop offset=".48" stop-color="#E8B66F"/><stop offset="1" stop-color="#C88D4D"/></linearGradient>
+ <linearGradient id="light" x1="200" y1="180" x2="440" y2="460" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF1D9"/><stop offset="1" stop-color="#EBCB9C"/></linearGradient>
+ <linearGradient id="scarf" x1="250" y1="430" x2="390" y2="570" gradientUnits="userSpaceOnUse"><stop stop-color="#254A67"/><stop offset="1" stop-color="#102334"/></linearGradient>
+ <filter id="shadow" x="0" y="0" width="640" height="640"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<ellipse cx="320" cy="568" rx="190" ry="25" fill="#07111C" opacity=".25" filter="url(#shadow)"/>
+<!-- ears -->
+<path d="M174 176C103 125 72 177 91 284c12 72 48 124 104 113l40-146z" fill="#BF854A"/>
+<path d="M466 176c71-51 102 1 83 108-12 72-48 124-104 113l-40-146z" fill="#BF854A"/>
+<path d="M165 198c-34-17-48 19-36 82 10 48 28 75 54 76l27-110zM475 198c34-17 48 19 36 82-10 48-28 75-54 76l-27-110z" fill="#D99E5C"/>
+<!-- neck/body -->
+<path d="M159 420c-61 34-87 99-79 157h480c8-58-18-123-79-157l-70-48H229z" fill="url(#fur)"/>
+<path d="M216 399c17 64 52 105 104 105s87-41 104-105l-54-44H270z" fill="url(#light)"/>
+<!-- head -->
+<path d="M157 244c0-113 65-178 163-178s163 65 163 178v103c0 111-67 181-163 181s-163-70-163-181z" fill="url(#fur)"/>
+<path d="M185 287c17-52 53-73 88-57 17 8 25 26 25 48-3 49-29 78-66 78-31 0-53-26-47-69zm182-9c0-22 8-40 25-48 35-16 71 5 88 57 6 43-16 69-47 69-37 0-63-29-66-78z" fill="url(#light)"/>
+<!-- muzzle -->
+<path d="M237 359c13-38 47-56 83-56s70 18 83 56c10 31-4 74-32 94-17 12-34 17-51 17s-34-5-51-17c-28-20-42-63-32-94z" fill="#FFF0D7"/>
+<ellipse cx="320" cy="354" rx="55" ry="39" fill="#302923"/>
+<ellipse cx="303" cy="343" rx="14" ry="9" fill="#6B5A4D" opacity=".55"/>
+<!-- eyes -->
+<ellipse cx="239" cy="281" rx="13" ry="17" fill="#2B241F"/><ellipse cx="401" cy="281" rx="13" ry="17" fill="#2B241F"/>
+<circle cx="243" cy="275" r="4" fill="#FFF"/><circle cx="405" cy="275" r="4" fill="#FFF"/>
+<!-- smile -->
+<path d="M320 389v27m0 0c-19 19-42 17-56 2m56-2c19 19 42 17 56 2" fill="none" stroke="#72503A" stroke-width="6" stroke-linecap="round"/>
+<path d="M291 418c11 9 21 13 29 13s18-4 29-13c-2 29-14 43-29 43s-27-14-29-43z" fill="#D98282"/>
+<!-- scarf -->
+<path d="M220 474c30 26 64 39 100 39s70-13 100-39l-18 101H238z" fill="url(#scarf)"/>
+<path d="M244 486c24 15 49 22 76 22s52-7 76-22" fill="none" stroke="#83D7E6" stroke-width="4" opacity=".9"/>
+<path d="M320 513l-20 42 20 29 20-29z" fill="#83D7E6" opacity=".9"/>
+<path d="M320 526v42m-18-13 18 13 18-13" fill="none" stroke="#16364D" stroke-width="3" stroke-linecap="round"/>
+</svg>
