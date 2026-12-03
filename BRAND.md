@@ -65,3 +65,14 @@ Use clear, direct language. Explain technical concepts without unnecessary jargo
 ## Product naming
 
 SnowTech Labs is the umbrella brand. SnowAI, SnowApps, SnowGames, SnowSystems, SnowCloud, SnowSecurity, and SnowResearch are working names for areas of exploration, not claims that separate products already exist.
+
+
+## Source asset files
+
+- `assets/logo-lockup.svg`: primary horizontal logo lockup.
+- `assets/snowflake.svg`: primary color symbol.
+- `assets/snowflake-mono.svg`: monochrome symbol for single-color applications.
+- `assets/favicon.svg`: compact browser/app icon.
+- `assets/snow-mascot.svg`: initial illustrated mascot artwork.
+
+Keep original SVG files as source assets. Export raster variants only when a platform requires them. Do not stretch, recolor arbitrarily, or add effects to the primary logo.
