@@ -40,3 +40,5 @@ if ("IntersectionObserver" in window) {
 } else {
   revealTargets.forEach((element) => element.classList.add("is-visible"));
 }
+
+// SnowTech Labs website deployment refresh — 2026-12-03
