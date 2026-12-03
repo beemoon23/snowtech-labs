@@ -7,12 +7,14 @@ This roadmap describes intended stages. Dates and delivery commitments will be a
 - [x] Establish initial mission, vision, and values.
 - [x] Record initial brand direction.
 - [x] Define technology-selection and engineering principles.
-- [ ] Finalize visual identity and brand assets.
+- [x] Publish the first institutional website implementation.
+- [x] Create the initial geometric brand mark and mascot placeholder.
+- [ ] Finalize production logo exports and mascot artwork based on approved photos.
 - [ ] Decide repository governance and contribution model.
-- [ ] Define the first product opportunity.
 
 ## Stage 2 — Digital presence
-- [ ] Build an institutional website.
+- [x] Build an institutional website.
+- [ ] Enable and verify public hosting.
 - [ ] Publish product and project pages as they become real.
 - [ ] Establish official contact and support channels.
 - [ ] Publish privacy and legal information appropriate to deployed services.
