@@ -8,6 +8,7 @@ on:
       - "styles.css"
       - "script.js"
       - "assets/**"
+      - "scripts/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
