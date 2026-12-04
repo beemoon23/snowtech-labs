@@ -59,3 +59,51 @@
 .brand-visual .orbit-two{inset:18% -5%}
 .brand-visual .visual-caption{background:#e7dfd1}
 @media(max-width:640px){.brand-visual .brand-orbit{margin-bottom:48px}}
+
+
+/* Hero identity panel — crafted graphic composition */
+.brand-visual{min-height:520px;background:#e9e5dc!important;position:relative;isolation:isolate}
+.brand-visual .visual-topline{color:#77766f}
+.brand-visual .brand-orbit{width:min(68%,390px);margin:auto;aspect-ratio:1;position:relative;display:grid;place-items:center;z-index:1}
+.brand-visual .brand-orbit::before{content:"";position:absolute;inset:7%;border:1px solid rgba(37,79,229,.28);border-radius:50%;animation:orbit-breathe 7s ease-in-out infinite}
+.brand-visual .brand-orbit::after{content:"";position:absolute;inset:23%;border:1px dashed rgba(37,79,229,.3);border-radius:50%;animation:orbit-spin 38s linear infinite}
+.brand-visual .brand-orbit img{width:31%;height:auto;position:relative;z-index:3;filter:drop-shadow(0 12px 18px rgba(37,79,229,.18));animation:symbol-float 6s ease-in-out infinite}
+.brand-visual .orbit{position:absolute;border:1px solid rgba(37,79,229,.16);border-radius:50%;pointer-events:none}
+.brand-visual .orbit-one{inset:-7% 19%;transform:rotate(38deg)}
+.brand-visual .orbit-two{inset:19% -7%;transform:rotate(-38deg)}
+.brand-visual .orbit-three{inset:1% 1%;border-color:rgba(238,138,75,.24);transform:rotate(45deg) scaleX(.58)}
+.brand-visual .orbit-dot{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 6px rgba(238,138,75,.12);z-index:4}
+.brand-visual .dot-one{top:12%;right:19%}
+.brand-visual .dot-two{bottom:16%;left:13%;width:6px;height:6px;background:var(--blue)}
+.brand-visual .orbit-cross{position:absolute;right:4%;bottom:20%;font-size:25px;color:var(--orange);animation:slow-spin 18s linear infinite}
+.visual-index,.visual-side-note,.visual-bottomline{position:absolute;z-index:4;font:700 8px/1.5 "DM Sans",sans-serif;letter-spacing:1.5px;color:#77766f}
+.visual-index{top:68px;left:25px;right:25px;display:flex;justify-content:space-between}
+.visual-index span{color:var(--blue)}
+.visual-side-note{right:23px;top:43%;color:var(--blue);font:700 10px/1.35 "Space Grotesk",sans-serif;letter-spacing:1px;text-align:right}
+.visual-side-note span{display:inline-block;margin-top:7px;font-size:18px;color:var(--orange)}
+.visual-bottomline{left:25px;right:25px;bottom:58px;display:flex;justify-content:space-between;font-size:7px}
+.brand-visual .visual-caption{background:transparent;border-top:1px solid rgba(23,27,35,.12);padding:13px 20px}
+.brand-visual .visual-caption strong{color:var(--ink)}
+.brand-visual .visual-caption span{color:#77766f}
+.ticker{position:relative;overflow:hidden;isolation:isolate}
+.ticker-track{display:flex;width:max-content;min-width:0;justify-content:flex-start;align-items:center;gap:0;padding:0;animation:ticker-seamless 48s linear infinite;will-change:transform}
+.ticker-group{display:flex;flex:none;align-items:center;gap:31px;padding:13px 24px;font:700 9px "Space Grotesk",sans-serif;letter-spacing:1.55px}
+.ticker-group b{font-size:15px;color:#ffb477;margin-inline:3px}
+.ticker-group span{opacity:.96}
+.ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes ticker-seamless{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@keyframes orbit-spin{to{transform:rotate(360deg)}}
+@keyframes slow-spin{to{transform:rotate(360deg)}}
+@keyframes orbit-breathe{0%,100%{transform:scale(.98);opacity:.65}50%{transform:scale(1.035);opacity:1}}
+@keyframes symbol-float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-9px) rotate(3deg)}}
+@media(max-width:640px){
+ .brand-visual{min-height:390px;height:390px}
+ .brand-visual .brand-orbit{width:min(67%,270px);margin:auto auto 48px}
+ .visual-index{top:58px;left:18px;right:18px;font-size:7px}
+ .visual-side-note{right:14px;font-size:8px}
+ .visual-bottomline{left:18px;right:18px;bottom:58px;font-size:6px}
+ .ticker-group{gap:20px;padding-inline:17px;font-size:8px}
+}
+@media(prefers-reduced-motion:reduce){
+ .brand-visual .brand-orbit::before,.brand-visual .brand-orbit::after,.brand-visual .brand-orbit img,.brand-visual .orbit-cross,.ticker-track{animation:none!important}
+}
