@@ -27,7 +27,7 @@ if (year) year.textContent = new Date().getFullYear();
 
 // Reveal real page sections as they enter the viewport.
 const revealTargets = document.querySelectorAll(
-  ".manifesto .section-kicker, .manifesto-grid, .fronts-heading, .front-card, .fronts-note, .snow-story-art, .snow-story-copy, .closing-stamp, .closing>div:last-child"
+  ".manifesto .section-kicker, .manifesto-grid, .fronts-heading, .front-card, .fronts-note, .closing-stamp, .closing>div:last-child"
 );
 revealTargets.forEach((element, index) => {
   element.classList.add("reveal");
