@@ -46,3 +46,16 @@
 .snow-story-art:before{background:#d9c3a6;opacity:.45}
 .snow-story-art img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;mix-blend-mode:normal;filter:none}
 @media(max-width:640px){.hero-dog-wrap{padding:50px 18px 48px}.hero-dog-wrap img{object-position:50% 38%}}
+
+
+/* Public identity: abstract studio artwork, no personal mascot or photographs. */
+.brand-visual{background:#e7dfd1;isolation:isolate}
+.brand-visual .brand-orbit{position:relative;width:min(72%,390px);aspect-ratio:1;display:grid;place-items:center;margin:auto auto 48px}
+.brand-visual .brand-orbit::before,.brand-visual .brand-orbit::after{content:"";position:absolute;inset:8%;border:1px solid rgba(37,79,229,.25);border-radius:50%}
+.brand-visual .brand-orbit::after{inset:22%;border-color:rgba(238,138,75,.42)}
+.brand-visual .brand-orbit img{position:relative;z-index:2;width:34%;height:auto;filter:drop-shadow(0 12px 18px rgba(37,79,229,.12))}
+.brand-visual .orbit{position:absolute;border:1px solid rgba(37,79,229,.16);border-radius:50%;transform:rotate(-28deg)}
+.brand-visual .orbit-one{inset:-5% 18%}
+.brand-visual .orbit-two{inset:18% -5%}
+.brand-visual .visual-caption{background:#e7dfd1}
+@media(max-width:640px){.brand-visual .brand-orbit{margin-bottom:48px}}
