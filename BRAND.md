@@ -7,7 +7,7 @@ An independent technology studio: curious, multidisciplinary, product-minded, an
 - Editorial, expressive, warm, and confident.
 - Human details and playful moments balanced with precise typography and structured layouts.
 - Avoid generic sci-fi gradients, glowing orbits, dashboard-like hero compositions, and overused AI visual clichés.
-- Snow is a recognizable Golden Retriever mascot and a supporting brand character, not the corporate logo.
+- Keep the public identity focused on the studio and its work; personal symbols and private inspirations stay out of public-facing brand materials.
 
 ## Color system
 - Warm paper: `#F5F2EB`
@@ -23,12 +23,10 @@ An independent technology studio: curious, multidisciplinary, product-minded, an
 - Space Grotesk for display and brand headings.
 - DM Sans for body copy and interface text.
 
-## Logo and mascot
+## Logo and public identity
 - Use the snowflake symbol for the company mark and favicon.
 - Use the horizontal lockup where a full brand signature is needed.
-- Keep the Snow mascot separate from the logo.
-- Mascot art should preserve the real dog's defining visual qualities: broad friendly face, floppy ears, rich golden coat, abundant feathering around the neck and chest, and an approachable expression.
-- Do not simplify Snow into a short-haired generic dog icon.
+- Do not use personal photographs, pet imagery, or private-life references in public brand materials unless explicitly approved for a specific release.
 
 ## Voice
 Direct, optimistic, curious, and human. Avoid exaggerated claims and vague AI-first marketing language.
