@@ -36,7 +36,6 @@ def main():
 
     svg_files = [
         ROOT / "assets/snowflake.svg",
-        ROOT / "assets/snow-mascot.svg",
         ROOT / "assets/logo-lockup.svg",
         ROOT / "assets/snowflake-mono.svg",
         ROOT / "assets/favicon.svg",
